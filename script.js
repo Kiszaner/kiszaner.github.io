@@ -21,11 +21,11 @@ const available = day => !isAdventYear || day <= now.getDate();
 
 if (isAdventYear) {
   const remaining = 24 - now.getDate();
-  statusText.textContent = `${now.getDate()} December · ${remaining > 0 ? remaining + " doors remaining" : "All doors ready"}`;
+  statusText.textContent = `${now.getDate()} de diciembre · ${remaining > 0 ? remaining + " puertas restantes" : "Todas las puertas están listas"}`;
 } else if (inDecember) {
-  statusText.textContent = "December preview · every door is available";
+  statusText.textContent = "Vista previa de diciembre · todas las puertas disponibles";
 } else {
-  statusText.textContent = "Advent preview · every door is available";
+  statusText.textContent = "Vista previa del Adviento · todas las puertas disponibles";
 }
 
 function openGame(day) {
@@ -38,11 +38,11 @@ function openGame(day) {
   logo.replaceChildren();
   const logoImage = document.createElement("img");
   logoImage.src = game.cover;
-  logoImage.alt = `${game.title} cover`;
+  logoImage.alt = `Portada de ${game.title}`;
   logoImage.loading = "eager";
   logo.append(logoImage);
 
-  document.querySelector("#dialogDay").textContent = `Door ${String(day).padStart(2, "0")}`;
+  document.querySelector("#dialogDay").textContent = `Puerta ${String(day).padStart(2, "0")}`;
   document.querySelector("#dialogTitle").textContent = game.title;
   document.querySelector("#dialogText").textContent = game.description;
 
@@ -61,9 +61,9 @@ function openGame(day) {
   const door = document.querySelector(`[data-day="${day}"]`);
   const doorImage = door.querySelector(".door-cover");
   doorImage.src = game.cover;
-  doorImage.alt = `${game.title} cover`;
+  doorImage.alt = `Portada de ${game.title}`;
   door.classList.add("opened");
-  door.setAttribute("aria-label", `Door ${day}: ${game.title}, opened`);
+  door.setAttribute("aria-label", `Puerta ${day}: ${game.title}, abierta`);
 
   dialog.showModal();
 }
@@ -71,7 +71,7 @@ function openGame(day) {
 async function initializeCalendar() {
   try {
     const response = await fetch(`games.json?cache=${Date.now()}`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`Could not load games.json: ${response.status}`);
+    if (!response.ok) throw new Error(`No se pudo cargar games.json: ${response.status}`);
 
     const data = await response.json();
     games = data.games;
@@ -86,8 +86,8 @@ async function initializeCalendar() {
       door.className = `door${isAvailable ? " available" : " locked"}${opened.has(day) ? " opened" : ""}`;
       door.dataset.day = day;
       door.setAttribute("aria-label", isAvailable
-        ? `Door ${day}: ${game.title}${opened.has(day) ? ", opened" : ""}`
-        : `Door ${day}: locked`);
+        ? `Puerta ${day}: ${game.title}${opened.has(day) ? ", abierta" : ""}`
+        : `Puerta ${day}: bloqueada`);
 
       const number = document.createElement("span");
       number.className = "door-number";
@@ -99,7 +99,7 @@ async function initializeCalendar() {
       const image = document.createElement("img");
       image.className = "door-cover";
       image.src = opened.has(day) ? game.cover : closedImage;
-      image.alt = opened.has(day) ? `${game.title} cover` : "Mysterious closed game door";
+      image.alt = opened.has(day) ? `Portada de ${game.title}` : "Puerta misteriosa cerrada";
       image.loading = "lazy";
       imageWrapper.append(image);
 
@@ -117,7 +117,7 @@ async function initializeCalendar() {
       calendar.append(door);
     });
   } catch (error) {
-    statusText.textContent = "Could not load the game calendar";
+    statusText.textContent = "No se pudo cargar el calendario";
     calendar.innerHTML = `<p class="load-error">${error.message}</p>`;
   }
 }

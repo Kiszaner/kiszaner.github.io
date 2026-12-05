@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#07111f">
-  <meta name="description" content="A festive games advent calendar.">
-  <title>Game Nights — Advent Calendar</title>
+  <meta name="theme-color" content="#16101f">
+  <meta name="description" content="Calendarion't de Advienton't de juegos de la comunidad de KarmaDoc.">
+  <title>Calendarion't de Advienton't</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,31 +14,27 @@
 
   <main class="page-shell">
     <header class="hero">
-      <p class="eyebrow"><span></span> December countdown <span></span></p>
-      <h1>Game Nights</h1>
-      <p class="subtitle">Twenty-four days of worlds worth getting lost in.</p>
+      <h1><span>Calendarion't</span> de Advienton't</h1>
+      <p class="eyebrow"><span></span> De la comunidad de Doc <span></span></p>
+      <p class="subtitle">Veinticuatro juegos escogidos con cariño por la comunidad para Doc.</p>
       <div class="calendar-status" role="status">
         <span class="status-dot"></span>
-        <span id="statusText">Checking today's door…</span>
+        <span id="statusText">Consultando la puerta de hoy…</span>
       </div>
     </header>
 
-    <section class="calendar" id="calendar" aria-label="Game advent calendar"></section>
-
-    <footer>
-      <p>Made for cozy winter evenings <span aria-hidden="true">✦</span></p>
-    </footer>
+    <section class="calendar" id="calendar" aria-label="Calendario de Adviento de juegos"></section>
   </main>
 
   <dialog class="game-dialog" id="gameDialog" aria-labelledby="dialogTitle">
-    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close">×</button>
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Cerrar">×</button>
     <div class="dialog-glow"></div>
     <div class="dialog-content">
       <div class="dialog-logo" id="dialogLogo" aria-hidden="true"></div>
       <p class="dialog-day" id="dialogDay"></p>
       <h2 id="dialogTitle"></h2>
       <p class="dialog-text" id="dialogText"></p>
-      <a class="steam-link" id="steamLink" target="_blank" rel="noopener noreferrer">View on Steam</a>
+      <a class="steam-link" id="steamLink" target="_blank" rel="noopener noreferrer">Ver en Steam</a>
     </div>
   </dialog>
 
