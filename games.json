@@ -2,31 +2,31 @@
   "closedImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=85",
   "games": [
     {
-      "title": "Hollow Knight",
-      "description": "Descend into a fallen underground kingdom filled with lost bugs, hand-drawn halls, and precise, quiet combat.",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1rgi.jpg",
-      "steam": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+      "title": "Whisper of the House",
+      "description": "\"Juego de ordenar cositas y algo más, siento que te gustaría mucho. Es cortito, lo platiné en 9hr. Todo esto es una forma de devolverte el cariño y ánimo que nos haz dado a muchos a lo largo de los años. Gracias por tanto, perdón por tan poco. Con cariño de tu punto cardinal favorito ❤️\" - Este",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa9pl.jpg",
+      "steam": "https://store.steampowered.com/app/2589500/Whisper_of_the_House/",
       "color": "#b7a36a"
     },
     {
-      "title": "Celeste",
-      "description": "Climb a mountain, meet memorable residents, and discover that every small step can change everything.",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3byy.jpg",
-      "steam": "https://store.steampowered.com/app/504230/Celeste/",
+      "title": "Big Walk",
+      "description": "\"Juego sobre explorar y resolver puzles, siempre con unas vuelta chulisima al necesitar de otro/s amigo// para resolverlos! El auténtico reto? La comunicación.\nEl juego da pie a a situaciones MUY graciosas. Dura entorno a 10 horas y si te quedas con ganas hay buen postgame. Se puede jugar hasta con 12 jugadores dividiendose en grupillos de 4! Ideal para, ejem, jugar con subs en el discord!\nTe queremos Doc!! Cuenta siempre con mi lapiz y mi espalda (para los latigazos) ❤️ \" - Jaime",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co7h9m.jpg",
+      "steam": "https://store.steampowered.com/app/1478500/Big_Walk/",
       "color": "#6ca8b7"
     },
     {
-      "title": "Stardew Valley",
-      "description": "Restore an overgrown farm, learn the rhythms of the seasons, and become part of a small valley community.",
+      "title": "Genesis Noir",
+      "description": "\"Aunque no sea de este año, este juego siempre estará asociado en mi corazoncito a este canal, al tocarme en un sorteo de un stream navideño de hace años. Aunque ya lo conoces, te recomiendo rejugarlo, tanto por su mensaje bonito tras una trama melancólica, como por la calidez de su música y arte.\" - Charuteru",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2y2b.jpg",
-      "steam": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+      "steam": "https://store.steampowered.com/app/735290/Genesis_Noir/",
       "color": "#cf7b68"
     },
     {
-      "title": "Hades",
-      "description": "Fight through the shifting underworld again and again in a fast, character-rich journey toward freedom.",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co39vc.jpg",
-      "steam": "https://store.steampowered.com/app/1145360/Hades/",
+      "title": "Path of Exile 2",
+      "description": "\"Este juego siempre te esperará con los brazos abiertos, igual que tu comunidad\" - Yawmoght",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co8ae0.jpg",
+      "steam": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
       "color": "#87a9d2"
     },
     {
