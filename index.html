@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="A festive games advent calendar.">
+  <title>Game Nights — Advent Calendar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <header class="hero">
+      <p class="eyebrow"><span></span> December countdown <span></span></p>
+      <h1>Game Nights</h1>
+      <p class="subtitle">Twenty-four days of worlds worth getting lost in.</p>
+      <div class="calendar-status" role="status">
+        <span class="status-dot"></span>
+        <span id="statusText">Checking today's door…</span>
+      </div>
+    </header>
+
+    <section class="calendar" id="calendar" aria-label="Game advent calendar"></section>
+
+    <footer>
+      <p>Made for cozy winter evenings <span aria-hidden="true">✦</span></p>
+    </footer>
+  </main>
+
+  <dialog class="game-dialog" id="gameDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close">×</button>
+    <div class="dialog-glow"></div>
+    <div class="dialog-content">
+      <div class="dialog-logo" id="dialogLogo" aria-hidden="true"></div>
+      <p class="dialog-day" id="dialogDay"></p>
+      <h2 id="dialogTitle"></h2>
+      <p class="dialog-text" id="dialogText"></p>
+      <div class="dialog-tags" id="dialogTags"></div>
+      <a class="igdb-link" id="igdbLink" target="_blank" rel="noopener noreferrer">View on IGDB</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

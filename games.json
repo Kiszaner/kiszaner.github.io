@@ -1,0 +1,197 @@
+{
+  "closedImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=85",
+  "games": [
+    {
+      "title": "Hollow Knight",
+      "description": "Descend into a fallen underground kingdom filled with lost bugs, hand-drawn halls, and precise, quiet combat.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1rgi.jpg",
+      "igdb": "https://www.igdb.com/games/hollow-knight",
+      "color": "#b7a36a",
+      "tags": ["Metroidvania", "Atmospheric"]
+    },
+    {
+      "title": "Celeste",
+      "description": "Climb a mountain, meet memorable residents, and discover that every small step can change everything.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3byy.jpg",
+      "igdb": "https://www.igdb.com/games/celeste",
+      "color": "#6ca8b7",
+      "tags": ["Platformer", "Indie"]
+    },
+    {
+      "title": "Stardew Valley",
+      "description": "Restore an overgrown farm, learn the rhythms of the seasons, and become part of a small valley community.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1n29.jpg",
+      "igdb": "https://www.igdb.com/games/stardew-valley",
+      "color": "#cf7b68",
+      "tags": ["Farming", "Cozy"]
+    },
+    {
+      "title": "Hades",
+      "description": "Fight through the shifting underworld again and again in a fast, character-rich journey toward freedom.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co39vc.jpg",
+      "igdb": "https://www.igdb.com/games/hades",
+      "color": "#87a9d2",
+      "tags": ["Roguelike", "Action"]
+    },
+    {
+      "title": "Portal 2",
+      "description": "Solve mind-bending test chambers with a portal device, sharp writing, and an unusually unreliable partner.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1rs4.jpg",
+      "igdb": "https://www.igdb.com/games/portal-2",
+      "color": "#8e75bd",
+      "tags": ["Puzzle", "Sci-fi"]
+    },
+    {
+      "title": "Minecraft",
+      "description": "Shape an infinite world block by block, whether you want to build, explore, survive, or just play.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co8fu7.jpg",
+      "igdb": "https://www.igdb.com/games/minecraft",
+      "color": "#6f9d78",
+      "tags": ["Sandbox", "Survival"]
+    },
+    {
+      "title": "Outer Wilds",
+      "description": "Explore a miniature solar system caught in a twenty-two-minute loop and follow every mystery to its source.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1r7f.jpg",
+      "igdb": "https://www.igdb.com/games/outer-wilds",
+      "color": "#c38c55",
+      "tags": ["Exploration", "Mystery"]
+    },
+    {
+      "title": "Ori and the Will of the Wisps",
+      "description": "Journey through a luminous forest in a fast, heartfelt platform adventure about courage and belonging.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2r1i.jpg",
+      "igdb": "https://www.igdb.com/games/ori-and-the-will-of-the-wisps",
+      "color": "#55b4b1",
+      "tags": ["Metroidvania", "Adventure"]
+    },
+    {
+      "title": "It Takes Two",
+      "description": "Become a pair of tiny, reluctant heroes in a playful co-op adventure made around cooperation.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2l8g.jpg",
+      "igdb": "https://www.igdb.com/games/it-takes-two",
+      "color": "#4c91aa",
+      "tags": ["Co-op", "Adventure"]
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "description": "Gather companions and make consequential choices across a deep, reactive fantasy role-playing adventure.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co670h.jpg",
+      "igdb": "https://www.igdb.com/games/baldurs-gate-iii",
+      "color": "#ca6b48",
+      "tags": ["RPG", "Fantasy"]
+    },
+    {
+      "title": "No Man's Sky",
+      "description": "Chart strange planets, catalogue alien life, and build a path through an enormous procedural universe.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1r75.jpg",
+      "igdb": "https://www.igdb.com/games/no-mans-sky",
+      "color": "#b59a55",
+      "tags": ["Exploration", "Sci-fi"]
+    },
+    {
+      "title": "Control",
+      "description": "Explore the impossible corridors of the Federal Bureau of Control and bend reality to survive.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2ed3.jpg",
+      "igdb": "https://www.igdb.com/games/control",
+      "color": "#73966c",
+      "tags": ["Action", "Supernatural"]
+    },
+    {
+      "title": "Sea of Stars",
+      "description": "Return to classic turn-based adventure with a bright world, timing-based combat, and generous traversal.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co5vmg.jpg",
+      "igdb": "https://www.igdb.com/games/sea-of-stars",
+      "color": "#789779",
+      "tags": ["JRPG", "Retro"]
+    },
+    {
+      "title": "Dave the Diver",
+      "description": "Dive for seafood by day and run a bustling seaside sushi bar by night in a charming marine adventure.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1ncs.jpg",
+      "igdb": "https://www.igdb.com/games/dave-the-diver",
+      "color": "#d28a63",
+      "tags": ["Adventure", "Management"]
+    },
+    {
+      "title": "Subnautica",
+      "description": "Explore an alien ocean, gather life-saving materials, and face the beauty of being far below the surface.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1r7c.jpg",
+      "igdb": "https://www.igdb.com/games/subnautica",
+      "color": "#d1b66b",
+      "tags": ["Survival", "Ocean"]
+    },
+    {
+      "title": "Dead Cells",
+      "description": "Leap through an ever-changing castle in a fast, exacting roguelike-action adventure.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1tmu.jpg",
+      "igdb": "https://www.igdb.com/games/dead-cells",
+      "color": "#c66d69",
+      "tags": ["Roguelike", "Action"]
+    },
+    {
+      "title": "Cuphead",
+      "description": "Challenge a parade of animated boss fights in a tough run-and-gun journey through hand-drawn caricatures.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1m8h.jpg",
+      "igdb": "https://www.igdb.com/games/cuphead",
+      "color": "#91b6c7",
+      "tags": ["Platformer", "Boss Rush"]
+    },
+    {
+      "title": "Slay the Spire",
+      "description": "Climb a strange spire by building powerful card decks and adapting to every encounter.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1s1r.jpg",
+      "igdb": "https://www.igdb.com/games/slay-the-spire",
+      "color": "#70a37d",
+      "tags": ["Deckbuilder", "Roguelike"]
+    },
+    {
+      "title": "Disco Elysium",
+      "description": "Unravel a murder in a worn-out city through a detective role-playing story driven by conversations and doubt.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1r0z.jpg",
+      "igdb": "https://www.igdb.com/games/disco-elysium",
+      "color": "#b988a5",
+      "tags": ["RPG", "Narrative"]
+    },
+    {
+      "title": "The Witness",
+      "description": "Explore an island of ancient machinery and learn to read its deceptively simple line puzzles.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1v3j.jpg",
+      "igdb": "https://www.igdb.com/games/the-witness",
+      "color": "#739cb6",
+      "tags": ["Puzzle", "Exploration"]
+    },
+    {
+      "title": "Spiritfarer",
+      "description": "Build a cozy moving home and guide spirits toward their final farewells in a warm management adventure.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2g2n.jpg",
+      "igdb": "https://www.igdb.com/games/spiritfarer",
+      "color": "#70a89c",
+      "tags": ["Management", "Story"]
+    },
+    {
+      "title": "Factorio",
+      "description": "Automate an industrial base on an alien world, from the first drill to a perfectly balanced factory.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1txc.jpg",
+      "igdb": "https://www.igdb.com/games/factorio",
+      "color": "#b87361",
+      "tags": ["Automation", "Strategy"]
+    },
+    {
+      "title": "Kentucky Route Zero",
+      "description": "Travel a surreal highway through Kentucky in a dreamlike theatrical story of debt and connection.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1w0v.jpg",
+      "igdb": "https://www.igdb.com/games/kentucky-route-zero",
+      "color": "#8994ad",
+      "tags": ["Narrative", "Adventure"]
+    },
+    {
+      "title": "Journey",
+      "description": "Cross an endless desert toward a distant mountain with only a traveler you meet along the way.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1rgi.jpg",
+      "igdb": "https://www.igdb.com/games/journey",
+      "color": "#d2ad65",
+      "tags": ["Adventure", "Atmospheric"]
+    }
+  ]
+}
