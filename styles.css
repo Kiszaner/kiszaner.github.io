@@ -285,7 +285,13 @@ footer span { color: var(--gold); }
 }
 .dialog-day { margin: 0 0 8px; color: var(--gold); font-size: .72rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
 .dialog-content h2 { margin: 0 0 14px; font-family: Georgia, serif; font-size: 2.5rem; font-weight: 500; }
-.dialog-text { max-width: 620px; margin: 0 auto; color: var(--muted); line-height: 1.75; }
+.dialog-text {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--muted);
+  line-height: 1.75;
+  white-space: pre-line;
+}
 .steam-link {
   display: inline-block;
   margin-top: 20px;
