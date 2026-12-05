@@ -45,12 +45,15 @@ function openGame(day) {
   document.querySelector("#dialogDay").textContent = `Door ${String(day).padStart(2, "0")}`;
   document.querySelector("#dialogTitle").textContent = game.title;
   document.querySelector("#dialogText").textContent = game.description;
-  document.querySelector("#dialogTags").replaceChildren(...game.tags.map(tag => {
-    const span = document.createElement("span");
-    span.textContent = tag;
-    return span;
-  }));
-  document.querySelector("#igdbLink").href = game.igdb;
+
+  const steamLink = document.querySelector("#steamLink");
+  if (game.steam) {
+    steamLink.href = game.steam;
+    steamLink.hidden = false;
+  } else {
+    steamLink.removeAttribute("href");
+    steamLink.hidden = true;
+  }
 
   opened.add(day);
   localStorage.setItem("gameAdventOpened", JSON.stringify([...opened]));
