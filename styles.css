@@ -267,7 +267,7 @@ footer span { color: var(--gold); }
 }
 
 .dialog-glow { height: 260px; background: radial-gradient(circle at 50% 80%, var(--game-color, #69b7ad), transparent 70%), linear-gradient(145deg, #17293a, #09131e); }
-.dialog-content { position: relative; padding: 150px 48px 42px; text-align: center; }
+.dialog-content { position: relative; padding: 216px 48px 42px; text-align: center; }
 .dialog-logo {
   position: absolute;
   left: calc(50% - 108px);
@@ -275,7 +275,7 @@ footer span { color: var(--gold); }
   display: grid;
   place-items: center;
   width: 216px;
-  height: 216px;
+  height: 282px;
   border: 8px solid #0d1a28;
   border-radius: 28px;
   background: var(--game-color, #69b7ad);
@@ -321,7 +321,7 @@ footer span { color: var(--gold); }
   .calendar { grid-template-columns: repeat(3, 1fr); gap: 9px; }
   .door-number { top: 9px; left: 10px; }
   .door-icon { inset: 32px 10px 10px; }
-  .dialog-content { padding: 150px 24px 36px; }
+  .dialog-content { padding: 216px 24px 36px; }
 }
 
 .load-error {
