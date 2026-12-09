@@ -79,28 +79,51 @@ function openGame(day) {
 }
 
 function renderDescription(container, description) {
-  const urlPattern = /https?:\/\/[^\s<>"']+/g;
+  const tokenPattern = /<\/?s>|https?:\/\/[^\s<>"']+/gi;
   let cursor = 0;
+  let strikeElement = null;
   container.replaceChildren();
 
-  for (const match of description.matchAll(urlPattern)) {
-    let url = match[0];
-    while (/[.,!?;:)\]}]$/.test(url)) url = url.slice(0, -1);
-    if (!url) continue;
+  const appendText = text => {
+    (strikeElement || container).append(document.createTextNode(text));
+  };
 
+  for (const match of description.matchAll(tokenPattern)) {
     const start = match.index;
-    container.append(document.createTextNode(description.slice(cursor, start)));
+    appendText(description.slice(cursor, start));
+
+    const token = match[0];
+    if (/^<s>$/i.test(token)) {
+      if (strikeElement) {
+        appendText(token);
+      } else {
+        strikeElement = document.createElement("s");
+        container.append(strikeElement);
+      }
+      cursor = start + token.length;
+      continue;
+    }
+
+    if (/^<\/s>$/i.test(token)) {
+      if (strikeElement) strikeElement = null;
+      else appendText(token);
+      cursor = start + token.length;
+      continue;
+    }
+
+    let url = token;
+    while (/[.,!?;:)\]}]$/.test(url)) url = url.slice(0, -1);
 
     const link = document.createElement("a");
     link.href = url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = url;
-    container.append(link);
+    (strikeElement || container).append(link);
     cursor = start + url.length;
   }
 
-  container.append(document.createTextNode(description.slice(cursor)));
+  appendText(description.slice(cursor));
 }
 
 async function initializeCalendar() {
