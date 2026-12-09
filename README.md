@@ -2,11 +2,15 @@
 
 A small, static 24-day games advent calendar built with HTML, CSS, JavaScript, and `games.json`.
 
-The calendar uses remote cover artwork URLs from IGDB and one remote Unsplash image as the generic closed-door image. No image files are stored in the repository.
+Game covers can use remote URLs or image files stored in the repository. The generic closed-door image currently uses a remote Unsplash URL.
 
 ## Updating games
 
-Edit `games.json` to change game titles, descriptions, cover URLs, IGDB links, colors, and tags. The calendar reads the first 24 entries in the `games` array.
+Edit `games.json` to change game titles, descriptions, cover paths, optional links, and colors. Each game can use an optional `url` property; when present, the popup displays **Ver enlace**. Existing `steam` values are still supported and display **Ver en Steam** when `url` is absent.
+
+Description URLs beginning with `http://` or `https://` become clickable links that open in a new tab. Newlines in descriptions are preserved.
+
+To use a local cover, place the image in the repository (for example, `assets/covers/game-name.jpg`) and set `cover` to that relative path. Remote cover URLs continue to work as before.
 
 ## Local preview
 

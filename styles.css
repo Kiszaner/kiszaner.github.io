@@ -296,7 +296,9 @@ footer span { color: var(--gold); }
   line-height: 1.75;
   white-space: pre-line;
 }
-.steam-link {
+.dialog-text a { color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.dialog-text a:hover { color: var(--ink); }
+.game-link {
   display: inline-block;
   margin-top: 20px;
   color: var(--gold);
@@ -306,8 +308,8 @@ footer span { color: var(--gold); }
   text-decoration: none;
   text-transform: uppercase;
 }
-.steam-link[hidden] { display: none; }
-.steam-link:hover { text-decoration: underline; }
+.game-link[hidden] { display: none; }
+.game-link:hover { text-decoration: underline; }
 
 @keyframes doorIn { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
 @keyframes dialogIn { from { opacity: 0; transform: translateY(16px) scale(.96); } to { opacity: 1; transform: none; } }

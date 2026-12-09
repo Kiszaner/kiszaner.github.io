@@ -44,15 +44,25 @@ function openGame(day) {
 
   document.querySelector("#dialogDay").textContent = `Puerta ${String(day).padStart(2, "0")}`;
   document.querySelector("#dialogTitle").textContent = game.title;
-  document.querySelector("#dialogText").textContent = game.description;
+  renderDescription(document.querySelector("#dialogText"), game.description);
 
-  const steamLink = document.querySelector("#steamLink");
-  if (game.steam) {
-    steamLink.href = game.steam;
-    steamLink.hidden = false;
+  const gameLink = document.querySelector("#gameLink");
+  const externalUrl = game.url || game.steam;
+  let validExternalUrl = false;
+  try {
+    const parsedUrl = new URL(externalUrl);
+    validExternalUrl = parsedUrl.protocol === "http:" || parsedUrl.protocol === "https:";
+  } catch {
+    validExternalUrl = false;
+  }
+
+  if (validExternalUrl) {
+    gameLink.href = externalUrl;
+    gameLink.textContent = game.url ? "Ver enlace" : "Ver en Steam";
+    gameLink.hidden = false;
   } else {
-    steamLink.removeAttribute("href");
-    steamLink.hidden = true;
+    gameLink.removeAttribute("href");
+    gameLink.hidden = true;
   }
 
   opened.add(day);
@@ -66,6 +76,31 @@ function openGame(day) {
   door.setAttribute("aria-label", `Puerta ${day}: ${game.title}, abierta`);
 
   dialog.showModal();
+}
+
+function renderDescription(container, description) {
+  const urlPattern = /https?:\/\/[^\s<>"']+/g;
+  let cursor = 0;
+  container.replaceChildren();
+
+  for (const match of description.matchAll(urlPattern)) {
+    let url = match[0];
+    while (/[.,!?;:)\]}]$/.test(url)) url = url.slice(0, -1);
+    if (!url) continue;
+
+    const start = match.index;
+    container.append(document.createTextNode(description.slice(cursor, start)));
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = url;
+    container.append(link);
+    cursor = start + url.length;
+  }
+
+  container.append(document.createTextNode(description.slice(cursor)));
 }
 
 async function initializeCalendar() {
