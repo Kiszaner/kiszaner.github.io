@@ -2,6 +2,13 @@
   "closedImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=85",
   "games": [
     {
+      "title": "Cairn",
+      "description": "Conquista una cima jamás alcanzada en este juego de supervivencia de escalada de los creadores de Furi y Haven. Asciende a tu antojo y planifica tu ruta, gestionando pitones y recursos para sobrevivir al monte Kami. Descubre lo que Aava está dispuesta a sacrificar para lograr el ascenso de su vida.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobdqk.jpg",
+      "steam": "https://store.steampowered.com/app/1588550/Cairn/",
+      "color": "#d1b66b"
+    },
+    {
       "title": "Whisper of the House",
       "description": "\"Juego de ordenar cositas y algo más, siento que te gustaría mucho. Es cortito, lo platiné en 9hr. Todo esto es una forma de devolverte el cariño y ánimo que nos haz dado a muchos a lo largo de los años. Gracias por tanto, perdón por tan poco. Con cariño de tu punto cardinal favorito ❤️\" - Este",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa9pl.jpg",
@@ -43,13 +50,6 @@
       "steam": "",
       "url": "https://murdoku.com/play/",
       "color": "#55b4b1"
-    },
-    {
-      "title": "Subnautica",
-      "description": "Explore an alien ocean, gather life-saving materials, and face the beauty of being far below the surface.",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1r7c.jpg",
-      "steam": "https://store.steampowered.com/app/264710/Subnautica/",
-      "color": "#d1b66b"
     },
     {
       "title": "Moon Sweepers",
