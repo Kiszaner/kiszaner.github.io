@@ -9,6 +9,9 @@ const statusText = document.querySelector("#statusText");
 const now = new Date();
 const inDecember = now.getMonth() === 11;
 const isAdventYear = inDecember && now.getFullYear() === 2026;
+const localHostnames = ["localhost", "127.0.0.1", "[::1]", "::1"];
+const isLocalhost = localHostnames.includes(location.hostname) || location.hostname.endsWith(".localhost");
+const debugMode = isLocalhost && new URLSearchParams(location.search).get("debug") === "1";
 
 let opened;
 try {
@@ -17,9 +20,11 @@ try {
   opened = new Set();
 }
 
-const available = day => !isAdventYear || day <= now.getDate();
+const available = day => debugMode || !isAdventYear || day <= now.getDate();
 
-if (isAdventYear) {
+if (debugMode) {
+  statusText.textContent = "Modo de prueba local · todas las puertas disponibles";
+} else if (isAdventYear) {
   const remaining = 24 - now.getDate();
   statusText.textContent = `${now.getDate()} de diciembre · ${remaining > 0 ? remaining + " puertas restantes" : "Todas las puertas están listas"}`;
 } else if (inDecember) {

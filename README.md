@@ -22,6 +22,8 @@ python -m http.server 4173
 
 Then open `http://localhost:4173`.
 
+To preview every game regardless of the current date, open `http://localhost:4173/?debug=1`. This override only works on localhost and is ignored on GitHub Pages.
+
 ## GitHub Pages
 
 GitHub Pages can serve this repository directly:
