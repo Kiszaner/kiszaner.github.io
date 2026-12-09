@@ -63,7 +63,7 @@ body::before {
   padding: 72px 0 36px;
 }
 
-.hero { text-align: center; margin-bottom: 42px; }
+.hero { position: relative; text-align: center; margin-bottom: 42px; }
 
 .eyebrow {
   display: flex;
@@ -80,8 +80,36 @@ body::before {
 
 .eyebrow span { width: 28px; height: 1px; background: rgba(228, 189, 112, .5); }
 
+.title-lockup {
+  --mascot-width: clamp(64px, 20vw, 200px);
+  --side-space: calc(var(--mascot-width) + 12px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, max(0px, min(840px, calc(100% - var(--side-space) - var(--side-space))))) minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  margin: 0 auto 24px;
+}
+
+.title-mascot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: auto;
+  max-width: var(--mascot-width);
+  margin: 0;
+  object-fit: contain;
+  object-position: left center;
+}
+
 h1 {
-  margin: 0 0 24px;
+  grid-column: 2;
+  justify-self: center;
+  width: max-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(3.2rem, 8vw, 6.5rem);
   font-weight: 500;
@@ -318,6 +346,8 @@ footer span { color: var(--gold); }
 @media (max-width: 560px) {
   .page-shell { width: min(100% - 24px, 1120px); padding-top: 44px; }
   .hero { margin-bottom: 28px; }
+  .title-lockup { --mascot-width: 64px; --side-space: 72px; }
+  .title-lockup h1 { font-size: 2.4rem; }
   .calendar { grid-template-columns: repeat(3, 1fr); gap: 9px; }
   .door-number { top: 9px; left: 10px; }
   .door-icon { inset: 32px 10px 10px; }

@@ -5,6 +5,20 @@ const calendar = document.querySelector("#calendar");
 const dialog = document.querySelector("#gameDialog");
 const closeButton = document.querySelector("#dialogClose");
 const statusText = document.querySelector("#statusText");
+const titleHeading = document.querySelector(".title-lockup h1");
+const titleMascot = document.querySelector(".title-mascot");
+const hero = document.querySelector(".hero");
+
+const syncMascotHeight = () => {
+  const isCompact = window.matchMedia("(max-width: 560px)").matches;
+  const reference = isCompact ? titleHeading : hero;
+  titleMascot.style.height = `${reference.getBoundingClientRect().height}px`;
+};
+
+const titleResizeObserver = new ResizeObserver(syncMascotHeight);
+titleResizeObserver.observe(hero);
+titleResizeObserver.observe(titleHeading);
+syncMascotHeight();
 
 const now = new Date();
 const inDecember = now.getMonth() === 11;
