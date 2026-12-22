@@ -12,6 +12,20 @@ Description URLs beginning with `http://` or `https://` become clickable links t
 
 To use a local cover, place the image in the repository (for example, `assets/covers/game-name.jpg`) and set `cover` to that relative path. Remote cover URLs continue to work as before.
 
+An extra secret door appears on December 24 (and in local debug mode). Configure its content with an optional top-level `secretGame` object in `games.json`:
+
+```json
+"secretGame": {
+	"title": "Secret game title",
+	"description": "The extra community surprise.",
+	"cover": "assets/covers/secret-game.jpg",
+	"url": "https://example.com/game",
+	"color": "#f2b96b"
+}
+```
+
+If `secretGame` is omitted, the extra door uses a generic surprise message and the closed-door image.
+
 ## Local preview
 
 From this directory, run:

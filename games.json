@@ -172,5 +172,12 @@
       "url": "https://worldofwarcraft.blizzard.com/forever",
       "color": "#d2ad65"
     }
-  ]
+  ],
+  "secretGame": {
+  "title": "3 Vegetales Lavados",
+  "description": "\"Quiero hablar de mi nueva comida favorita los 3 vegetales lavados.\nSe pueden hacer directamente en el microondas y combinan perfectamente con carne o con pasta con aceite y un poquito de sal (o pasarse). \n\nTodo comida de estudiante universitario. Tengo 30 años soy joven.\n\nDicho esto, en los gamen'ts awardn'ts me enteré de todo lo que te ocurrido durante este último año (Menos por la parte que estaba todo silenciado en Twitch).  Y creo que como buen fiel sub es importante también hablar de la alimentación, porque es importante comer bien.\n\nEspero que el año que viene vuelvas a los streams y podamos verte acabar los yakuzas o para mi mas importante empezar muchos juegos bonitos y fantásticos y tener mas ganas de seguir jugando a videojuegos  gracias a ti.\n\n¡Superverduras o algo así! Y feliz Lune y maldito Maltes.\n(Superfuerza)\" - Truenoscur",
+  "cover": "assets/covers/vegetales.png",
+  "url": "",
+  "color": "#f2b96b"
+}
 }

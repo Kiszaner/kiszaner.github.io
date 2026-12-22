@@ -238,6 +238,16 @@ h1 span {
     #281936;
 }
 
+.door.secret-door {
+  border-color: rgba(242,185,107,.72);
+  background:
+    radial-gradient(circle at 50% 45%, rgba(242,185,107,.2), transparent 62%),
+    #281936;
+  box-shadow: inset 0 0 26px rgba(242,185,107,.12), 0 12px 24px rgba(0,0,0,.18);
+}
+
+.door.secret-door .door-number { color: var(--gold); }
+
 .door.available .door-icon { opacity: .72; filter: none; }
 
 .door.opened { border-color: rgba(242,185,107,.42); }
