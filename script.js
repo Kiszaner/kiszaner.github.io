@@ -1,5 +1,6 @@
 let games = [];
 let closedImage = "";
+let secretGame = null;
 
 const calendar = document.querySelector("#calendar");
 const dialog = document.querySelector("#gameDialog");
@@ -23,6 +24,7 @@ syncMascotHeight();
 const now = new Date();
 const inDecember = now.getMonth() === 11;
 const isAdventYear = inDecember && now.getFullYear() === 2026;
+const isSecretDate = inDecember && now.getDate() === 24;
 const localHostnames = ["localhost", "127.0.0.1", "[::1]", "::1"];
 const isLocalhost = localHostnames.includes(location.hostname) || location.hostname.endsWith(".localhost");
 const debugMode = isLocalhost && new URLSearchParams(location.search).get("debug") === "1";
@@ -34,7 +36,7 @@ try {
   opened = new Set();
 }
 
-const available = day => debugMode || !isAdventYear || day <= now.getDate();
+const available = day => debugMode || (day === 25 && isSecretDate) || !isAdventYear || day <= now.getDate();
 
 if (debugMode) {
   statusText.textContent = "Modo de prueba local · todas las puertas disponibles";
@@ -50,18 +52,21 @@ if (debugMode) {
 function openGame(day) {
   if (!available(day)) return;
 
-  const game = games[day - 1];
-  document.documentElement.style.setProperty("--game-color", game.color);
+  const isSecretGame = day === 25;
+  const game = isSecretGame ? secretGame : games[day - 1];
+  document.documentElement.style.setProperty("--game-color", game.color || "#f2b96b");
 
   const logo = document.querySelector("#dialogLogo");
   logo.replaceChildren();
   const logoImage = document.createElement("img");
-  logoImage.src = game.cover;
+  logoImage.src = game.cover || closedImage;
   logoImage.alt = `Portada de ${game.title}`;
   logoImage.loading = "eager";
   logo.append(logoImage);
 
-  document.querySelector("#dialogDay").textContent = `Puerta ${String(day).padStart(2, "0")}`;
+  document.querySelector("#dialogDay").textContent = isSecretGame
+    ? "Casilla extra secreta"
+    : `Puerta ${String(day).padStart(2, "0")}`;
   document.querySelector("#dialogTitle").textContent = game.title;
   renderDescription(document.querySelector("#dialogText"), game.description);
 
@@ -89,7 +94,7 @@ function openGame(day) {
 
   const door = document.querySelector(`[data-day="${day}"]`);
   const doorImage = door.querySelector(".door-cover");
-  doorImage.src = game.cover;
+  doorImage.src = game.cover || closedImage;
   doorImage.alt = `Portada de ${game.title}`;
   door.classList.add("opened");
   door.setAttribute("aria-label", `Puerta ${day}: ${game.title}, abierta`);
@@ -153,6 +158,13 @@ async function initializeCalendar() {
     const data = await response.json();
     games = data.games;
     closedImage = data.closedImage;
+    secretGame = {
+      title: "¡Sorpresa extra!",
+      description: "Una sorpresa adicional para la comunidad.",
+      cover: closedImage,
+      color: "#f2b96b",
+      ...data.secretGame
+    };
 
     games.forEach((game, index) => {
       const day = index + 1;
@@ -193,6 +205,33 @@ async function initializeCalendar() {
       door.addEventListener("click", () => openGame(day));
       calendar.append(door);
     });
+
+    if (isSecretDate || debugMode) {
+      const secretDay = 25;
+      const secretDoor = document.createElement("button");
+      secretDoor.type = "button";
+      secretDoor.className = `door available secret-door${opened.has(secretDay) ? " opened" : ""}`;
+      secretDoor.dataset.day = secretDay;
+      secretDoor.setAttribute("aria-label", "Casilla extra secreta");
+
+      const number = document.createElement("span");
+      number.className = "door-number";
+      number.textContent = "24+";
+
+      const imageWrapper = document.createElement("span");
+      imageWrapper.className = "door-icon";
+
+      const image = document.createElement("img");
+      image.className = "door-cover";
+      image.src = opened.has(secretDay) ? secretGame.cover : closedImage;
+      image.alt = opened.has(secretDay) ? `Portada de ${secretGame.title}` : "Sorpresa secreta";
+      image.loading = "lazy";
+      imageWrapper.append(image);
+
+      secretDoor.append(number, imageWrapper);
+      secretDoor.addEventListener("click", () => openGame(secretDay));
+      calendar.append(secretDoor);
+    }
   } catch (error) {
     statusText.textContent = "No se pudo cargar el calendario";
     calendar.innerHTML = `<p class="load-error">${error.message}</p>`;
