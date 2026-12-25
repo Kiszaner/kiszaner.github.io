@@ -24,7 +24,7 @@ syncMascotHeight();
 const now = new Date();
 const inDecember = now.getMonth() === 11;
 const isAdventYear = inDecember && now.getFullYear() === 2026;
-const isSecretDate = inDecember && now.getDate() === 24;
+const isSecretAvailable = now >= new Date(2026, 11, 24);
 const localHostnames = ["localhost", "127.0.0.1", "[::1]", "::1"];
 const isLocalhost = localHostnames.includes(location.hostname) || location.hostname.endsWith(".localhost");
 const debugMode = isLocalhost && new URLSearchParams(location.search).get("debug") === "1";
@@ -36,7 +36,7 @@ try {
   opened = new Set();
 }
 
-const available = day => debugMode || (day === 25 && isSecretDate) || !isAdventYear || day <= now.getDate();
+const available = day => debugMode || (day === 25 && isSecretAvailable) || !isAdventYear || day <= now.getDate();
 
 if (debugMode) {
   statusText.textContent = "Modo de prueba local · todas las puertas disponibles";
@@ -206,7 +206,7 @@ async function initializeCalendar() {
       calendar.append(door);
     });
 
-    if (isSecretDate || debugMode) {
+    if (isSecretAvailable || debugMode) {
       const secretDay = 25;
       const secretDoor = document.createElement("button");
       secretDoor.type = "button";
